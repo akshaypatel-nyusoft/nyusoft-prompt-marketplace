@@ -1,0 +1,14 @@
+{
+  "name": "nyusoft-prompts",
+  "owner": {
+    "name": "Nyusoft Solution LLP",
+    "email": "akshay.patel@nyusoft.com"
+  },
+  "plugins": [
+    {
+      "name": "nyusoft-prompt-library",
+      "source": "./plugins/nyusoft-prompt-library",
+      "description": "Search and use Nyusoft's shared AI prompt library directly in Claude. Google sign-in, @nyusoft.com only."
+    }
+  ]
+}

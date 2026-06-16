@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nyusoft-prompt-library": {
+      "type": "http",
+      "url": "https://amie-nonprobable-preharmoniously.ngrok-free.dev/mcp"
+    }
+  }
+}

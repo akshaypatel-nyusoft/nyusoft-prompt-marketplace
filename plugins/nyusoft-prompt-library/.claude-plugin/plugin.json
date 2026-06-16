@@ -1,0 +1,12 @@
+{
+  "name": "nyusoft-prompt-library",
+  "displayName": "Nyusoft Prompt Library",
+  "version": "1.0.0",
+  "description": "Search and use Nyusoft's shared AI prompt library from Claude. Connects to the Nyusoft MCP server over HTTP (Google sign-in, @nyusoft.com only).",
+  "author": {
+    "name": "Nyusoft",
+    "email": "akshay.patel@nyusoft.com"
+  },
+  "homepage": "https://github.com/nyusoft/nyusoft-prompt-marketplace",
+  "keywords": ["prompts", "nyusoft", "knowledge-base", "mcp"]
+}
